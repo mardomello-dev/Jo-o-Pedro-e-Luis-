@@ -1,0 +1,53 @@
+html {
+	cursor: url(faca.png) 16 16, auto;
+}
+
+body {
+	background-image: url(safari.jpg);
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+.mosquito1 {
+	width: 70px;
+	height: 70px;
+}
+
+.mosquito2 {
+	width: 100px;
+	height: 100px;
+}
+
+.mosquito3 {
+	width: 100px;
+	height: 100px;
+}
+
+.ladoA {
+	transform: scaleX(1);
+}
+
+.ladoB {
+	transform: scaleX(-1);
+}
+
+.painel {
+	position: absolute;
+	width: 170px;
+	padding: 10px;
+	left: 0px;
+	bottom: 0px;
+	border-top:solid 1px #fff;
+	background-color: #fff;
+	opacity: 0.7
+}
+
+.vidas {
+	float: left;
+}
+
+.cronometro {
+	float: left;
+	font-size: 20px;
+	font-weight: bold;
+}

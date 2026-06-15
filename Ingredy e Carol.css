@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Portfólio Profissional</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        color:#333;
+    }
+
+    header{
+        background:#4a90e2;
+        color:white;
+        text-align:center;
+        padding:40px;
+    }
+
+    header img{
+        width:150px;
+        height:150px;
+        border-radius:50%;
+        border:4px solid white;
+        margin:15px 0;
+    }
+
+    section{
+        background:white;
+        margin:20px auto;
+        padding:20px;
+        max-width:900px;
+        border-radius:10px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2{
+        color:#4a90e2;
+        margin-bottom:15px;
+    }
+
+    ul{
+        padding-left:20px;
+    }
+
+    .projetos{
+        display:flex;
+        gap:20px;
+        flex-wrap:wrap;
+    }
+
+    .card{
+        background:#f9f9f9;
+        padding:15px;
+        border-radius:10px;
+        width:250px;
+        box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .card h3{
+        color:#4a90e2;
+        margin-bottom:10px;
+    }
+
+    form{
+        display:flex;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    input, textarea{
+        padding:10px;
+        border:1px solid #ccc;
+        border-radius:5px;
+    }
+
+    button{
+        background:#4a90e2;
+        color:white;
+        border:none;
+        padding:10px;
+        border-radius:5px;
+        cursor:pointer;
+    }
+
+    button:hover{
+        background:#357abd;
+    }
+
+    footer{
+        background:#333;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:20px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ingredy Lorranna e Ana Carolina</h1>
+
+    <!-- Troque pelo nome da sua foto -->
+    <img src="https://sl.bing.net/gPqnGuVp5We" alt="Minha Foto">
+
+    <h3>Futura Desenvolvedora Web</h3>
+</header>
+
+<section>
+    <h2>Sobre Mim</h2>
+    <p>
+        Tenho 17 anos, sou estudante do Ensino Médio e tenho interesse na área de tecnologia.
+        Meu objetivo profissional é atuar como desenvolvedora web, adquirindo experiência e
+        contribuindo para projetos inovadores.
+    </p>
+</section>
+
+<section>
+    <h2>Habilidades</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Trabalho em Equipe</li>
+        <li>Comunicação</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Projetos</h2>
+
+    <div class="projetos">
+
+        <div class="card">
+            <h3>Site Escolar</h3>
+            <p>Portal para informações e notícias da escola.</p>
+        </div>
+
+        <div class="card">
+            <h3>Loja Virtual</h3>
+            <p>Projeto de e-commerce para venda de produtos online.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sistema de Biblioteca</h3>
+            <p>Controle de empréstimos e cadastro de livros.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Contato</h2>
+
+    <form>
+        <input type="text" placeholder="Seu nome">
+
+        <input type="email" placeholder="Seu e-mail">
+
+        <textarea rows="5" placeholder="Digite sua mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>São Paulo - SP | 2026</p>
+    <p>Instagram | LinkedIn | GitHub</p>
+</footer>
+
+</body>
+</html>
